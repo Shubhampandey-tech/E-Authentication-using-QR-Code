@@ -1,0 +1,119 @@
+/* General Reset */
+body {
+    background-image: url('home.jpg');
+    /* Replace with your image file path */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* Makes the background cover the entire page */
+    background-position: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+    /* Ensure body takes full height */
+}
+
+/* Header */
+header {
+    align-items: center;
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Home Container */
+.home-container {
+    max-width: 300px;
+    width: 100%;
+    margin: 20px auto;
+    /* Center the container horizontally */
+    text-align: center;
+    align-items: left;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    /* Smooth transition for hover effect */
+}
+
+/* Hover Effect for Home Container */
+.home-container:hover {
+    border-color: #4CAF50;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transform: scale(1.05);
+}
+
+.home-container h2 {
+    font-size: 24px;
+}
+
+.button-container {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #45a049;
+}
+
+.btn-secondary {
+    background-color: #555;
+}
+
+.btn-secondary:hover {
+    background-color: #444;
+}
+
+/* About Button Styling */
+.about-button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-about {
+    background-color: #1E90FF;
+}
+
+.btn-about:hover {
+    background-color: #1C86EE;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(51, 51, 51, 0.8);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Main Content Area */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Vertically center content */
+    align-items: center;
+    /* Horizontally center content */
+    padding: 20px;
+}

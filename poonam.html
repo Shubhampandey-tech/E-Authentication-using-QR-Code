@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="student.css">
+</head>
+
+<body>
+    <header>
+        <h1>Student Profile</h1>
+    </header>
+    <main>
+        <div class="profile-container">
+            <div class="profile-image">
+                <img src="poonam.jpg" alt="Student Photo">
+            </div>
+            <div class="profile-details">
+                <h2>Personal Information</h2>
+                <p><strong>Name:</strong> Poonam Singh</p>
+                <p><strong>Class:</strong> CS-CYS</p>
+                <p><strong>Section:</strong> (Elite)</p>
+                <p><strong>Student_Id:</strong> 2312542</p>
+                <p><strong>Roll_no:</strong> 2301641720077</p>
+                <p><strong>HomeTown:</strong> Agra</p>
+                <p><strong>Mobile Number:</strong> +918470968897</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <button onclick="goToHome()">LogOut</button>
+        <!-- LinkedIn button -->
+        <a href="https://www.linkedin.com/in/poonam-singh123/" target="_blank">
+            <button class="btn-linkedin">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </button>
+        </a>
+        <!-- Projects button -->
+        <a href="project_poonam.html" target="_blank">
+            <button class="btn-projects">
+                Projects
+            </button>
+        </a>
+    </footer>
+
+    <script>
+        function goToHome() {
+            window.location.href = "homepage.html";
+        }
+    </script>
+</body>
+
+</html>

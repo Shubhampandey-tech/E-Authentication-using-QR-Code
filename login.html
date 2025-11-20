@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - E-Authentication</title>
+    <link rel="stylesheet" href="login_page.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="login.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Login</h1>
+    </header>
+    <main>
+        <div class="auth-box">
+            <h3>Welcome Back</h3>
+            <form id="login-form" onsubmit="return validateLogin(event)">
+                <label for="username">Email</label>
+                <input type="email" id="username" name="username" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+                <label for="otp">OTP</label>
+                <input type="text" id="otp" name="otp" placeholder="Enter the OTP" required>
+
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+            <button><a href="homepage.html" class=".back-home-btn">Back to Homepage</a></button>
+        </div>
+
+        <div class="qr-container">
+            <h4>Scan this QR code to get your OTP:</h4>
+            <div id="qrcode"></div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024-25 E-Authentication Project. All rights reserved.</p>
+    </footer>
+    <script src="login.js"></script>
+</body>
+
+</html>
